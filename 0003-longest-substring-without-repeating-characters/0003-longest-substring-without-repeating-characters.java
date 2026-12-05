@@ -5,7 +5,7 @@ class Solution {
         
          int i=0;
         // for(int i=0; i<s.length(); i++){
-            for(int j=i; j<s.length(); j++){
+            for(int j=0; j<s.length(); j++){
                 while(set.contains(s.charAt(j))){
                 set.remove(s.charAt(i));
                 i++;
