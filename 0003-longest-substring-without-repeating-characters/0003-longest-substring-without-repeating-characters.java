@@ -3,8 +3,8 @@ class Solution {
         HashSet<Character>set=new HashSet<>();
         int max=0;
         
-
-        for(int i=0; i<s.length(); i++){
+         int i=0;
+        // for(int i=0; i<s.length(); i++){
             for(int j=i; j<s.length(); j++){
                 while(set.contains(s.charAt(j))){
                 set.remove(s.charAt(i));
@@ -13,7 +13,7 @@ class Solution {
             set.add(s.charAt(j));
             max=Math.max(max, j-i+1);
             }
-        }
+        
         return max;
         
     }
