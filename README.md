@@ -13,4 +13,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Array
+|  |
+| ------- |
+| [3151-special-array-i](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/3151-special-array-i) |
 <!---LeetCode Topics End-->
