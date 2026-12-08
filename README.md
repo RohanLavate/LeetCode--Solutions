@@ -16,5 +16,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
 | [3151-special-array-i](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/3151-special-array-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
 <!---LeetCode Topics End-->
