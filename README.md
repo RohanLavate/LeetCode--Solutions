@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0015-3sum) |
+| [0039-combination-sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0039-combination-sum) |
 | [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
 | [3151-special-array-i](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/3151-special-array-i) |
 ## Bit Manipulation
@@ -31,4 +32,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0015-3sum) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
