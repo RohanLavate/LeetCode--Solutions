@@ -15,7 +15,7 @@ class Solution {
             result.add(new ArrayList<>(list));
             return;
         }
-        if(index==candidates.length || target<0){
+        if(index==candidates.length || candidates[index]>target){
             return;
         }
 
