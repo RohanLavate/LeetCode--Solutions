@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0022-generate-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0022-generate-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0040-combination-sum-ii) |
 | [0090-subsets-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0090-subsets-ii) |
@@ -50,5 +52,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
