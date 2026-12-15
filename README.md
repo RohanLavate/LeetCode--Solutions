@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0040-combination-sum-ii) |
 | [0090-subsets-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0090-subsets-ii) |
+| [0118-pascals-triangle](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0022-generate-parentheses) |
+| [0118-pascals-triangle](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
 ## Bracket Sequences
