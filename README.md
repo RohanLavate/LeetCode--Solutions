@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0022-generate-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0125-valid-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0015-3sum) |
+| [0125-valid-palindrome](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0125-valid-palindrome) |
 ## Sorting
 |  |
 | ------- |
