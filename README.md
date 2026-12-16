@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
 | [0238-product-of-array-except-self](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
 | [3151-special-array-i](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/3151-special-array-i) |
 ## Bit Manipulation
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
