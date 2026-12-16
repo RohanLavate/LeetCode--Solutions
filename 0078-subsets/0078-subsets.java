@@ -1,5 +1,6 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
+        Arrays.sort(nums);
         List<List<Integer>>result= new ArrayList<>();
             result.add(new ArrayList<>());
 
