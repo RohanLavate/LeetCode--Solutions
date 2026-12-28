@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3151-special-array-i](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/3151-special-array-i) |
 ## Bit Manipulation
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
 | ------- |
@@ -130,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0707-design-linked-list) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
