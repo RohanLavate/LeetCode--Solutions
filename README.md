@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
 | [0238-product-of-array-except-self](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
 ## Bracket Sequences
 |  |
