@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## String
 |  |
 | ------- |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0038-count-and-say) |
 | [0125-valid-palindrome](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0125-valid-palindrome) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Counting
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
