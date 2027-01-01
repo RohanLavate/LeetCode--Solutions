@@ -1,0 +1,36 @@
+class Solution {
+    public ListNode insertAtKthPosition(ListNode head, int X, int K) {
+        ListNode newNode = new ListNode(X);
+
+        if(K==1){
+            newNode.next=head;
+            return newNode;
+        }
+
+        if(head==null){
+            return head;
+        }
+
+        ListNode temp=head;
+        ListNode prev=null;
+        int count=0;
+
+        while(temp != null){
+            count++;
+
+            if(count==K){
+                newNode.next=temp;
+                prev.next=newNode;
+                break;
+            }
+
+            prev=temp;
+            temp=temp.next;
+        }
+        if(temp == null && count == K-1){
+        prev.next = newNode;
+       }
+
+        return head;
+    }
+}
