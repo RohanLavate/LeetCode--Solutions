@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
+| [1207-unique-number-of-occurrences](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## String
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0485-max-consecutive-ones) |
+| [1207-unique-number-of-occurrences](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3151-special-array-i](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/3151-special-array-i) |
 ## Bit Manipulation
