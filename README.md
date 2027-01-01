@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
 | [0238-product-of-array-except-self](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
