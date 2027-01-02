@@ -1,0 +1,40 @@
+/*
+// Definition for a Node.
+class ListNode {
+    public int data;
+    public ListNode prev;
+    public ListNode next;
+    public ListNode();
+    public ListNode(int data);
+    public ListNode(int data, ListNode prev, ListNode next);
+};
+*/
+
+class Solution {
+    public ListNode insertBeforeTail(ListNode head, int X) {
+        ListNode newNode=new ListNode(X);
+
+        if(head == null){
+            return newNode;
+        }
+        if(head.next == null){
+            head.prev=newNode;
+            newNode.next=head;
+            return newNode;
+        }
+
+        ListNode temp=head;
+
+        while(temp.next.next !=null){
+            temp=temp.next;
+        }
+        ListNode last= temp.next;
+        temp.next=newNode;
+        newNode.prev=temp;
+        newNode.next=last;
+        last.prev=newNode;
+
+        return head;
+        
+    }
+}
