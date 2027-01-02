@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 | [1207-unique-number-of-occurrences](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0198-house-robber) |
+| [0229-majority-element-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 ## Backtracking
 |  |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0229-majority-element-ii) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Divide and Conquer
 |  |
@@ -179,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0229-majority-element-ii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
