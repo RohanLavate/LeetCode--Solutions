@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0485-max-consecutive-ones](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0485-max-consecutive-ones) |
 | [1207-unique-number-of-occurrences](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0055-jump-game) |
+| [0334-increasing-triplet-subsequence](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0334-increasing-triplet-subsequence) |
 ## Math
 |  |
 | ------- |
@@ -174,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0169-majority-element) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/RohanLavate/LeetCode--Solutions/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
